@@ -1,0 +1,80 @@
+<title>Frostwillow Academy Weekly Schedule</title>
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            background-color: #f0f8ff;
+            margin: 0;
+            padding: 0;
+        }
+        .schedule {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #ffffff;
+            border: 2px solid #ccc;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        .header {
+            text-align: center;
+            font-size: 24px;
+            color: #4b0082;
+            margin-bottom: 20px;
+        }
+        .class {
+            margin: 10px 0;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            background-color: #f9f9f9;
+        }
+        .class img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 10px auto;
+        }
+    </style>
+
+
+    <div class="schedule">
+        <div class="header">Frostwillow Academy Weekly Schedule</div>
+        
+        <div class="class">
+            <h3>Monday: Potion Brewing</h3>
+            <p>Learn the art of crafting magical potions with Professor Elixira.</p>
+            <img src="path/to/FAIRY_IMAGE_1.jpg" alt="Fairy Image">
+        </div>
+        
+        <div class="class">
+            <h3>Tuesday: Enchanted Forest Exploration</h3>
+            <p>Discover the secrets of the mystical woods with Professor Willow.</p>
+            <img src="path/to/WHIMSICAL_TREE_IMAGE_1.jpg" alt="Whimsical Tree Image">
+        </div>
+        
+        
+    </div>
+
+
+Steps to Use the HTML Code
+Copy the Code:
+
+Copy the HTML code above into a text editor.
+Replace Image Paths:
+
+Replace path/to/FAIRY_IMAGE_1.jpg and path/to/WHIMSICAL_TREE_IMAGE_1.jpg with the actual file paths or URLs of your images.
+Save the File:
+
+Save the file with a .html extension, such as schedule.html.
+Open in a Browser:
+
+Open the saved file in a web browser to view the schedule with the embedded images.
+Customizing the Space
+Add More Classes: Duplicate the <div class="class"> section to add more classes to the schedule.
+Change Styles: Modify the CSS in the <style> section to change colors, fonts, or layout.
+Add Background Images: You can add a background image to the entire schedule by updating the body style:
+body {
+    background-image: url('path/to/background_image.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
